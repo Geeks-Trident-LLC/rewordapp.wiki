@@ -1,5 +1,3 @@
-# Rewrite Rule Editor
-
 All rewrite rules **must be defined in dictionary‑style YAML format**.
 
 ---
