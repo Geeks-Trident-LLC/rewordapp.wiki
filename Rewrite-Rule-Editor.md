@@ -1,12 +1,3 @@
-Here’s the updated, polished GitHub‑wiki Markdown page with:
-
-- **`rewrite_on_each_generate` added to the supported autogenerate keys**
-- **Your sample rule editor YAML appended at the end in a clean code block**
-
-Everything stays consistent, readable, and contributor‑friendly.
-
----
-
 # Rewrite Rule Editor
 
 All rewrite rules **must be defined in dictionary‑style YAML format**.
