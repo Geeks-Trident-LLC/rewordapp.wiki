@@ -1,4 +1,4 @@
-# Welcome to the RewordApp Wiki
+## Welcome to the RewordApp Wiki
 
 RewordApp helps teams safely share technical information by transforming sensitive text into **readable obfuscated form** — perfect for Gen‑AI workflows, tech support, field service, and external collaboration.
 
