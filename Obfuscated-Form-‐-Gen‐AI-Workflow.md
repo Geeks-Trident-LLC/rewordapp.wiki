@@ -38,14 +38,7 @@ Below is a high‑level view of how raw data flows through the system:
 
 ---
 
-## **Demo 🎯**
-
-Explore the walkthrough:  
--  **[Copilot Example: Validating Connectivity from Obfuscated Form](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Copilot-Example:-Validating-Connecting-from-Obfuscated-Form)**
-
----
-
-## **Advantages ✅**
+### **Advantages ✅**
 
 - **Offline preprocessing** - keeps sensitive data protected before any AI interaction.  
 - **Safe delegation** — tasks can be assigned to remote workers or freelancers with confidence.  
@@ -53,11 +46,18 @@ Explore the walkthrough:
 
 ---
 
-## **Disadvantages ⚠️**
+### **Disadvantages ⚠️**
 
 - **Requires clear policy** — some organizations may restrict the use of obfuscated data.  
 - **Higher cognitive load** — obfuscated text may be harder for workers who rely on visual‑spatial comprehension.  
 - **Not fully automated yet** — a data preparer is still needed to convert raw data into obfuscated form, which can increase operational cost.  
+
+---
+
+## **Demo 🎯**
+
+Explore the walkthrough:  
+-  **[Copilot Example: Validating Connectivity from Obfuscated Form](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Copilot-Example:-Validating-Connecting-from-Obfuscated-Form)**
 
 ---
 
