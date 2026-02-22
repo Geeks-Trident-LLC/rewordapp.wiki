@@ -2,9 +2,9 @@ All rewrite rules **must be defined in dictionary‑style YAML format**.
 
 ---
 
-## Token Rewrite Rules
+## Token Rule
 
-### Autogenerate Token Rules
+### Autogenerate Rule
 
 These rules automatically detect and rewrite specific token types.
 
@@ -35,7 +35,7 @@ These rules automatically detect and rewrite specific token types.
 
 ---
 
-### User‑Defined Token Editing Rules
+### User-Defined Rule
 
 These rules allow precise control over *where* and *how* a token is rewritten.
 
@@ -99,7 +99,7 @@ Same structure as above:
 
 ---
 
-## Unchanged Line Rules
+## Lines Rule
 
 > **Note:** Unchanged rules apply only to **line ranges**, not individual tokens.
 
