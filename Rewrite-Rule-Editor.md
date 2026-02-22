@@ -4,7 +4,7 @@ All rewrite rules **must be defined in dictionary‑style YAML format**.
 
 ## 1. Token Rewrite Rules
 
-### 1.1 Autogenerate Token Rules
+### Autogenerate Token Rules
 
 These rules automatically detect and rewrite specific token types.
 
@@ -35,7 +35,7 @@ These rules automatically detect and rewrite specific token types.
 
 ---
 
-### 1.2 User‑Defined Token Editing Rules
+### User‑Defined Token Editing Rules
 
 These rules allow precise control over *where* and *how* a token is rewritten.
 
@@ -55,9 +55,7 @@ Where:
 
 ---
 
-### 1.2.1 `rewrite_datetime`
-
-#### Examples
+#### rewrite_datetime
 
 **Example 1**
 
@@ -81,7 +79,7 @@ Where:
 
 ---
 
-### 1.2.2 `rewrite_date`
+#### rewrite_date
 
 Same structure as `rewrite_datetime`:
 
@@ -91,7 +89,7 @@ Same structure as `rewrite_datetime`:
 
 ---
 
-### 1.2.3 `rewrite_time`
+#### rewrite_time
 
 Same structure as above:
 
@@ -105,13 +103,13 @@ Same structure as above:
 
 > **Note:** Unchanged rules apply only to **line ranges**, not individual tokens.
 
-### 2.1 `unchanged_lines`
+### unchanged_lines
 
 You may specify unchanged lines using **string format** or **list format**.
 
 ---
 
-### 2.1.1 String Format
+#### String Format
 
 Supports:
 
@@ -135,7 +133,7 @@ Where:
 
 ---
 
-### 2.1.2 List (Pair) Format
+#### List (Pair) Format
 
 Supports:
 
@@ -167,7 +165,49 @@ Where:
 
 ---
 
-# Sample Rule Editor YAML
+## Demo
+
+Rewrite rules are defined in **dictionary‑style YAML** and control how RewordApp transforms text.
+
+One example: rewriting the output of a Linux `ping -c4 www.xyz.com` command and auto‑generating rewrite rules:
+
+```yaml
+#########################################################################
+# See the full list of rewrite rules in the wiki:
+# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rule-Editor
+#########################################################################
+rewrite_on_each_generate: true
+rewrite_word: true
+rewrite_url: true
+rewrite_ipv4: true
+rewrite_number: true
+```
+
+Another example: rewriting the output of `ls -la` and auto‑generating rules:
+
+```yaml
+#########################################################################
+# See the full list of rewrite rules in the wiki:
+# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rule-Editor
+#########################################################################
+rewrite_on_each_generate: true
+rewrite_word: true
+rewrite_number: true
+rewrite_file_permission: true
+```
+
+To make rewritten `ls -la` output more readable by transforming the datetime fields, simply add a `rewrite_datetime` rule:
+
+```yaml
+...
+rewrite_number: true
+rewrite_datetime: yes, 6, 3
+```
+
+---
+
+
+## Sample Rules
 
 ```yaml
 rewrite_on_each_generate: true
