@@ -26,21 +26,27 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 ## 🛠️ Programming with RewordApp
 
-- **Understanding `RewordBuilder`** - Architecture, design goals, and how the builder orchestrates rewrite logic.
+- **Understanding RewordBuilder** - Architecture, design goals, and how the builder orchestrates rewrite logic.
 
-- **Implementing `RewordBuilder`** - Code examples and best practices for extending or embedding RewordApp.
+- **Implementing RewordBuilder** - Code examples and best practices for extending or embedding RewordApp.
 
 ---
 
 ## 📘 Use Cases
 
 - **Obfuscated Form → Gen‑AI Solutions** - Safely provide AI with context without exposing sensitive data.
+  + Workflow
+  + Copilot Example: Windows Ping output
+  + Copilot Example: Linux Ping output
 
 - **Obfuscated Form for Tech Support** - Share logs and system messages securely.
+  + Workflow
 
 - **Obfuscated Form for Field Service** - Protect customer data while enabling troubleshooting.
+  + Workflow
 
 - **Obfuscated Form for External Users** - Collaborate with vendors or contractors without leaking internal details.
+  + Workflow
 
 ---
 
@@ -74,8 +80,3 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 - **GCP Deployment** - Cloud Run, App Engine, or Compute Engine options.
 
----
-
-## ❓ FAQ
-
-Common questions, troubleshooting tips, and best practices for using RewordApp effectively.
