@@ -34,19 +34,13 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 ## 📘 Use Cases
 
-- **Obfuscated Form → Gen‑AI Solutions** - Safely provide AI with context without exposing sensitive data.
-  + [Workflow](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Obfuscated-Form-%E2%80%90-Gen%E2%80%90AI-Workflow)
-  + [Copilot Example: Windows Ping output](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Copilot-Example:-Validating-Connecting-from-Obfuscated-Form)
-  + Copilot Example: Linux Ping output
+- **[Obfuscated Form → Gen‑AI Solutions](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Obfuscated-Form-%E2%80%90-Gen%E2%80%90AI-Workflow)** - Safely provide AI with context without exposing sensitive data.
 
 - **Obfuscated Form for Tech Support** - Share logs and system messages securely.
-  + Workflow
 
 - **Obfuscated Form for Field Service** - Protect customer data while enabling troubleshooting.
-  + Workflow
 
 - **Obfuscated Form for External Users** - Collaborate with vendors or contractors without leaking internal details.
-  + Workflow
 
 ---
 
