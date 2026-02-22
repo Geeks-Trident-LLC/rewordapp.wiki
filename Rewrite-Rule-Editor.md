@@ -2,7 +2,7 @@ All rewrite rules **must be defined in dictionary‑style YAML format**.
 
 ---
 
-## 1. Token Rewrite Rules
+## Token Rewrite Rules
 
 ### Autogenerate Token Rules
 
@@ -99,7 +99,7 @@ Same structure as above:
 
 ---
 
-## 2. Unchanged Line Rules
+## Unchanged Line Rules
 
 > **Note:** Unchanged rules apply only to **line ranges**, not individual tokens.
 
