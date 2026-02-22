@@ -35,8 +35,9 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 ## 📘 Use Cases
 
 - **Obfuscated Form → Gen‑AI Solutions** - Safely provide AI with context without exposing sensitive data.
-  + Workflow
-  + Copilot Example: Windows Ping output
+  + [Workflow](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Obfuscated-Form-%E2%80%90-Gen%E2%80%90AI-Workflow)
+  + [Copilot Example: Windows Ping output](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Copilot-Example:-Validating-Connecting-from-Obfuscated-Form
+https://www.microsoft.com/en-us/software-download/windows11)
   + Copilot Example: Linux Ping output
 
 - **Obfuscated Form for Tech Support** - Share logs and system messages securely.
