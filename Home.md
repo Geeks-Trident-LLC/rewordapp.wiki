@@ -24,7 +24,7 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 ---
 
-## 🛠️ Programming with RewordApp
+## 🛠️ Programming
 
 - **Understanding RewordBuilder** - Architecture, design goals, and how the builder orchestrates rewrite logic.
 
@@ -44,7 +44,7 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 ---
 
-## 🖥️ Launch RewordApp GUI on VirtualBox
+## 🖥️ VirtualBox
 
 - **Windows 11** - Steps to install and run the GUI inside a VM.
 
@@ -54,7 +54,7 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 ---
 
-## 🐳 Run RewordApp on Docker
+## 🐳 Docker
 
 - **Run the Sample RewordApp Container** - Quick start for local testing.
 
@@ -62,7 +62,7 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 ---
 
-## 🌐 Launch Web‑RewordApp
+## 🌐 Web‑RewordApp
 
 - **Local Machine Deployment** - Run the web version for personal or team use.
 
