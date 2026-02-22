@@ -54,13 +54,6 @@ Below is a high‑level view of how raw data flows through the system:
 
 ---
 
-## **Demo 🎯**
-
-Explore the walkthrough:  
--  **[Copilot Example: Validating Connectivity from Obfuscated Form](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Copilot-Example:-Validating-Connecting-from-Obfuscated-Form)**
-
----
-
 ## **Traditional Tech Problem‑Solving 🛠️**
 
 ```
@@ -106,4 +99,11 @@ Explore the walkthrough:
 ### **Considerations 🧩**
 - Data owners must collaborate with data preparers to ensure proper obfuscation  
 - Upfront operational cost may increase due to the need for a data‑preparation team  
-- Additional workflow steps are introduced due to the obfuscation process  
+- Additional workflow steps are introduced due to the obfuscation process
+
+---
+
+## **Demo 🎯**
+
+Explore the walkthrough:  
+-  **[Copilot Example: Validating Connectivity from Obfuscated Form](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Copilot-Example:-Validating-Connecting-from-Obfuscated-Form)**
