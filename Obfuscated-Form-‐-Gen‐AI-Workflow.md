@@ -64,13 +64,13 @@ Explore the walkthrough:
 ## **Traditional Tech Problem‑Solving 🛠️**
 
 ```
-+-----------------+      +--------------------------------+       +-------------+
-| Assignment      |      | Assigners                      |  ==>  | Solution(s) |
-+-----------------+      +--------------------------------+       +-------------+
-|  - Data         |  ==> |  - Must understand all data    |
-|  - Requirements |      |  - Experience required         |
-|  - Expectation  |      |  - Create AI prompt(s)         |
-+-----------------+      +--------------------------------+
++-----------------+      +------------------------------------+       +-------------+
+| Assignment      |      | Assigners                          |  ==>  | Solution(s) |
++-----------------+      +------------------------------------+       +-------------+
+|  - Data         |  ==> |  - May need to understand all data |
+|  - Requirements |      |  - Experience required             |
+|  - Expectation  |      |  - Create AI prompt(s)             |
++-----------------+      +------------------------------------+
 ```
 
 ### **Benefits 🌟**
@@ -90,8 +90,8 @@ Explore the walkthrough:
 +-----------------+      +--------------------------+     +----------------------------+       +-------------+
 | Assignment      |      | Data Preparer            |     | Assigners                  |  ==>  | Solution(s) |
 +-----------------+      +--------------------------+     +----------------------------+       +-------------+
-|  - Data         |  ==> |  - Obfuscated Data       | ==> |  - Understand partial data |
-|  - Requirements |      |  - Update requirements   |     |  - Less experience needed  |
+|  - Data         |  ==> |  - Obfuscated data       | ==> |  - Understand partial data |
+|  - Requirements |      |  - Might update req.     |     |  - Less experience needed  |
 |  - Expectation  |      |  - Expectation unchanged |     |  - Create AI prompt(s)     |
 +-----------------+      +--------------------------+     +----------------------------+
 ```
