@@ -6,9 +6,13 @@ Write a Python API that verifies connectivity of a network device using ping obf
 
 ---
 
-## 🪟 Windows Obfuscated Ping Output
+## 🧪 Test Data After Obfuscation
 
-### ❌ No Connectivity
+### 🪟 Windows Ping Output
+
+---
+
+#### ❌ No Connectivity
 
 ```text
 Kogp zahiamx buiwf gux cogf numx www.naawgrpocavr.com.
@@ -17,7 +21,7 @@ Kwaema bnabv xna geqa egf xzy epeog.
 
 ---
 
-### ✅ Connectivity Successful
+#### ✅ Good Connectivity
 
 ```text
 Kogpogp rc-bbh-van-74-12.qotcvg.net [34.101.21.88] soxn 86 dyxam uc fexe:
@@ -34,7 +38,8 @@ Ekkzutoqexa zuigf xzok xoqam og qowwo-mabugfm:
 
 ---
 
-### **🔒 In this Gen‑AI–assisted solution, only specific content is used (all other content remains protected)**
+#### 🔒 Specific Content
+In this Gen‑AI–assisted solution, only specific content is used (all other content remains protected)
 
 ```text
 Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
@@ -42,9 +47,14 @@ Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 
 ---
 
-## 🤖 Step 1: Create AI Prompt Solution
+## 🔄 Process
 
-### AI Prompt might evolve into something like this
+### 🤖 Build AI Prompt Solution
+
+---
+
+#### 📝 AI Prompt(s)
+AI Prompt might evolve into something like this
 
 ```text
 Create a Python function and pytest test suite that validate the ping output shown below. The implementation must perform the following tasks:
@@ -71,7 +81,7 @@ After parsing, the function must enforce these conditions:
 
 ---
 
-### Generated Python implementation (Ping Validator) might look like this
+#### 🐍 Generated Python implementation
 ```python
 import re
 
@@ -134,7 +144,7 @@ def validate_ping_output(text: str) -> bool:
 ```
 ---
 
-### **The generated pytest test suite might look like this**
+#### 🧪 Generated Pytest Test Suite
 
 Save as: `test_ping_validator.py`
 
@@ -198,7 +208,7 @@ def test_malformed_statistics_block_raises():
 
 ---
 
-## 🚀 Step 2: Run pytest
+### 🚀 Run Pytest
 
 ```bash
 pytest -v
@@ -206,7 +216,7 @@ pytest -v
 
 ---
 
-### **Expected Test Results**
+#### 📊 Expected Test Results
 
 ```text
 test_ping_validator.py::test_valid_ping_passes PASSED
@@ -220,9 +230,9 @@ test_ping_validator.py::test_malformed_statistics_block_raises PASSED
 
 ---
 
-## 🔍 Step 3: Manually Inspect and Verify (Optional)
+### 🔍 Manually Inspect or Verify (Optional)
 
-### Case 1 — No Connectivity (Expected Exception)
+#### Case 1 — ❌ No Connectivity
 
 ```python
 >>> no_connectivity_ping_output = """Kogp zahiamx buiwf gux cogf numx www.naawgrpocavr.com.
@@ -241,7 +251,7 @@ NoNetworkConnectionError: No IPv4 addresses found — no network connection.
 
 ---
 
-### Case 2 — Successful Connectivity (Expected: True)
+#### Case 2 — ✅ Good Connectivity
 
 ```python
 >>> good_connectivity_ping_output = """Kogpogp rc-bbh-van-74-12.qotcvg.net [34.101.21.88] soxn 86 dyxam uc fexe:
