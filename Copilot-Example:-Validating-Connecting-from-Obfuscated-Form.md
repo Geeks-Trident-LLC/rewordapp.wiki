@@ -38,7 +38,7 @@ Ekkzutoqexa zuigf xzok xoqam og qowwo-mabugfm:
 
 ---
 
-#### Specific Content
+#### Specific Raw Data
 In this Gen‑AI–assisted solution, only specific content is used (all other content remains protected)
 
 ```text
