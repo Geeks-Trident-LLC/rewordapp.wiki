@@ -212,9 +212,7 @@ The structure is preserved, but the rewritten content becomes too abstract for a
 If the data owner wants to keep certain lines readable, they can mark them as unchanged:
 
 ```yaml
-unchanged_lines:
-- "Mode                 LastWriteTime"
-- "Mode                 LastWriteTime"
+unchanged_lines: 4
 ```
 
 ---
@@ -230,9 +228,7 @@ rewrite_on_each_generate: true
 rewrite_word: true
 rewrite_file_permission: true
 rewrite_datetime: true, 2, 3
-unchanged_lines:
-- "Mode                 LastWriteTime"
-- "Mode                 LastWriteTime"
+unchanged_lines: 4
 ```
 
 ---
@@ -241,14 +237,13 @@ unchanged_lines:
 
 ```powershell
 (test_venv) PS C:\Users\user1\workspace> rewordapp --data-file $home\workspace\dummy-data.txt --rule-file $home\workspace\dummy-rule.txt
-Cozabhuzy: F:\Ogazg\htciua
-
+Fukafviky: F:\Ozakz\ozak7
 
 Mode                 LastWriteTime         Length Name
 ----                 -------------         ------ ----
-d-----        12/20/2025   3:32 PM                .geekstrident
-d-----          1/9/2026   3:02 AM                .regexapp
-d-----        12/19/2025   4:23 PM                .ssh
+d-----        10/20/2025   5:19 PM                .haaqzvkubapv
+d-----          9/9/2025   4:07 AM                .kahalemm
+d-----        10/25/2025   7:33 PM                .zzt
 
 (test_venv) PS C:\Users\user1\workspace>
 ```
