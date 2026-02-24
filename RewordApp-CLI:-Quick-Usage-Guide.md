@@ -16,19 +16,21 @@ PS C:\Users\user1> cd workspace
 PS C:\Users\user1\workspace> python -m venv test_venv
 ```
 
-### If Activation Fails (Execution Policy Error)
+---
 
-If you see an error like:
+### If Activation Fails
+
+If activation fails with an **Execution Policy** error such as:
 
 > “… running scripts is disabled on this system …”
 
-Run this command to allow script execution for your user:
+You can allow script execution **for your user only** by running:
 
 ```powershell
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 ```
 
-Then activate the virtual environment:
+Then activate the virtual environment again:
 
 ```powershell
 PS C:\Users\user1\workspace> .\test_venv\Scripts\Activate.ps1
@@ -84,7 +86,7 @@ For this demo, we’ll generate sample input by running a few PowerShell command
 
 ---
 
-### Create `dummy-data.txt`
+**Create `dummy-data.txt`**
 
 ```powershell
 # List the first 3 items in $HOME and save to dummy-data.txt
@@ -93,8 +95,6 @@ For this demo, we’ll generate sample input by running a few PowerShell command
 ```
 
 ---
-
-### View File Contents
 
 ```powershell
 (test_venv) PS C:\Users\user1\workspace> type $home\workspace\dummy-data.txt
