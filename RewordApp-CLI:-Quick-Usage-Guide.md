@@ -51,7 +51,7 @@ Collecting rewordapp
 
 ---
 
-## Quick Test
+### Quick Test
 
 ```powershell
 (test_venv) PS C:\Users\user1\workspace> rewordapp --version
