@@ -8,7 +8,7 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 ## 🚀 Basic Usage
 
-- **Using RewordApp via Console (CLI)** - Step‑by‑step examples for rewriting text, loading rule files, and exporting output.
+- **[Using RewordApp via Console (CLI)](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/RewordApp-CLI:-Quick-Usage-Guide)** - Step‑by‑step examples for rewriting text, loading rule files, and exporting output.
 
 - **Using RewordApp via GUI** - Learn how to launch the graphical interface, load files, preview rewrites, and save results.
 
