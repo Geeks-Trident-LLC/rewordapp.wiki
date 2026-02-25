@@ -5,15 +5,15 @@
 This demonstration uses **PowerShell on Windows 11** with an existing Python installation.
 
 ```powershell
-PS C:\Users\user1> python --version
+PS C:\Users\tester> python --version
 Python 3.14.3
 
 # If workspace does not exist, create one
-PS C:\Users\user1> mkdir workspace
-PS C:\Users\user1> cd workspace
+PS C:\Users\tester> mkdir workspace
+PS C:\Users\tester> cd workspace
 
 # Create virtual environment
-PS C:\Users\user1\workspace> python -m venv test_venv
+PS C:\Users\tester\workspace> python -m venv test_venv
 ```
 
 ---
@@ -33,8 +33,8 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 Then activate the virtual environment again:
 
 ```powershell
-PS C:\Users\user1\workspace> .\test_venv\Scripts\Activate.ps1
-(test_venv) PS C:\Users\user1\workspace>
+PS C:\Users\tester\workspace> .\test_venv\Scripts\Activate.ps1
+(test_venv) PS C:\Users\tester\workspace>
 ```
 
 ---
@@ -42,13 +42,13 @@ PS C:\Users\user1\workspace> .\test_venv\Scripts\Activate.ps1
 ### Install RewordApp
 
 ```powershell
-(test_venv) PS C:\Users\user1\workspace> pip install rewordapp
+(test_venv) PS C:\Users\tester\workspace> pip install rewordapp
 Collecting rewordapp
   Using cached rewordapp-0.3.2-py3-none-any.whl.metadata (8.5 kB)
 ...
 [notice] A new release of pip is available: 25.3 -> 26.0.1
 [notice] To update, run: python.exe -m pip install --upgrade pip
-(test_venv) PS C:\Users\user1\workspace>
+(test_venv) PS C:\Users\tester\workspace>
 ```
 
 ---
@@ -56,12 +56,12 @@ Collecting rewordapp
 ### Quick Test
 
 ```powershell
-(test_venv) PS C:\Users\user1\workspace> rewordapp --version
+(test_venv) PS C:\Users\tester\workspace> rewordapp --version
 rewordapp 0.3.2
-(test_venv) PS C:\Users\user1\workspace> 
+(test_venv) PS C:\Users\tester\workspace> 
 ```
 ```
-(test_venv) PS C:\Users\user1\workspace> rewordapp --dependency
+(test_venv) PS C:\Users\tester\workspace> rewordapp --dependency
 +---------------------------------------------------+
 | RewordApp v0.3.2 CE                               |
 | Platform: Windows 11 - Python 3.14.3              |
@@ -90,15 +90,15 @@ For this demo, we’ll generate sample input by running a few PowerShell command
 
 ```powershell
 # List the first 3 items in $HOME and save to dummy-data.txt
-(test_venv) PS C:\Users\user1\workspace> (dir $home | Select-Object -First 3 | Out-String).Trim() |
+(test_venv) PS C:\Users\tester\workspace> (dir $home | Select-Object -First 3 | Out-String).Trim() |
     Out-File -FilePath $home\workspace\dummy-data.txt -Encoding ascii
 ```
 
 ---
 
 ```powershell
-(test_venv) PS C:\Users\user1\workspace> type $home\workspace\dummy-data.txt
-Directory: C:\Users\user1
+(test_venv) PS C:\Users\tester\workspace> type $home\workspace\dummy-data.txt
+Directory: C:\Users\tester
 
 
 Mode                 LastWriteTime         Length Name
@@ -106,7 +106,7 @@ Mode                 LastWriteTime         Length Name
 d-----        12/20/2025   3:32 PM                .geekstrident
 d-----          1/9/2026   3:02 AM                .regexapp
 d-----        12/19/2025   4:23 PM                .ssh
-(test_venv) PS C:\Users\user1\workspace>
+(test_venv) PS C:\Users\tester\workspace>
 ```
 
 ## Explore CLI Usage
@@ -124,7 +124,7 @@ rewordapp -f $home\workspace\dummy-data.txt
 Example output:
 
 ```powershell
-(test_venv) PS C:\Users\user1\workspace> rewordapp --data-file $home\workspace\dummy-data.txt
+(test_venv) PS C:\Users\tester\workspace> rewordapp --data-file $home\workspace\dummy-data.txt
 Fuwafmiwy: D:\Olawl\mzcoi
 
 
@@ -134,7 +134,7 @@ d-----        84/40/4047   2:24 KP                .xaavlmwucasm
 d-----          8/5/4043   2:03 EP                .waxaherr
 d-----        84/85/4047   9:42 KP                .llq
 
-(test_venv) PS C:\Users\user1\workspace>
+(test_venv) PS C:\Users\tester\workspace>
 ```
 
 ---
@@ -236,7 +236,7 @@ unchanged_lines: 4
 ### Rerun With Updated Rules
 
 ```powershell
-(test_venv) PS C:\Users\user1\workspace> rewordapp --data-file $home\workspace\dummy-data.txt --rule-file $home\workspace\dummy-rule.txt
+(test_venv) PS C:\Users\tester\workspace> rewordapp --data-file $home\workspace\dummy-data.txt --rule-file $home\workspace\dummy-rule.txt
 Fukafviky: F:\Ozakz\ozak7
 
 Mode                 LastWriteTime         Length Name
@@ -245,7 +245,7 @@ d-----        10/20/2025   5:19 PM                .haaqzvkubapv
 d-----          9/9/2025   4:07 AM                .kahalemm
 d-----        10/25/2025   7:33 PM                .zzt
 
-(test_venv) PS C:\Users\user1\workspace>
+(test_venv) PS C:\Users\tester\workspace>
 ```
 
 ---
@@ -276,10 +276,10 @@ del $home\workspace\dummy-output.txt
 Remove Python Virtual Environment
 
 ```powershell
-(test_venv) PS C:\Users\user1\workspace> deactivate
-PS C:\Users\user1\workspace> cd $home
-PS C:\Users\user1> Remove-Item -Path $home\workspace\test_venv -Recurse -Force
-PS C:\Users\user1>
+(test_venv) PS C:\Users\tester\workspace> deactivate
+PS C:\Users\tester\workspace> cd $home
+PS C:\Users\tester> Remove-Item -Path $home\workspace\test_venv -Recurse -Force
+PS C:\Users\tester>
 ```
 
 ---
@@ -289,5 +289,5 @@ PS C:\Users\user1>
 If you want to remove the whole workspace:
 
 ```powershell
-PS C:\Users\user1> Remove-Item -Path $home\workspace -Recurse -Force
+PS C:\Users\tester> Remove-Item -Path $home\workspace -Recurse -Force
 ```
