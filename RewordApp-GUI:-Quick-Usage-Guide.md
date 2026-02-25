@@ -81,7 +81,7 @@ or
 
 ## Explore GUI Interface
 
-<img width="1201" height="948" alt="rewordapp-gui-interfaces" src="https://github.com/user-attachments/assets/b962f355-d235-43fe-9dd8-551bc2973c06" />
+<img width="1201" height="772" alt="rewordapp-gui-interfaces1" src="https://github.com/user-attachments/assets/e8753e6b-9220-461d-9d43-0e7dfb71b7f7" />
 
 ---
 
