@@ -17,7 +17,7 @@ Where:
 
 ---
 
-## Purpose
+### Purpose
 
 Enables detection and rewriting of date and time tokens. When set to `true` or `yes`, RewordApp identifies datetime segments and rewrites them according to the active rules while preserving the original formatting structure.
 
