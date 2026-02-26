@@ -44,21 +44,9 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 ---
 
-## 🖥️ VirtualBox
+## 🐳 Containerization
 
-- **Windows 11** - Steps to install and run the GUI inside a VM.
-
-- **Ubuntu** - Linux setup and GUI launch instructions.
-
-- **macOS** - Running RewordApp GUI on macOS‑based virtual machines.
-
----
-
-## 🐳 Docker
-
-- **Run the Sample RewordApp Container** - Quick start for local testing.
-
-- **Run RewordApp with Robot Framework** - Integrate rewriting into automated test pipelines.
+- **[RewordApp Docker Setup Guide](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/RewordApp-Docker-Setup-Guide)** — A streamlined quick‑start for running and testing RewordApp in a local container.
 
 ---
 
