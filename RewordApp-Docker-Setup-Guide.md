@@ -14,7 +14,7 @@ docker-rewordapp/
 
 ---
 
-## requirements.txt
+### requirements.txt
 
 ```txt
 pyyaml
@@ -25,7 +25,7 @@ rewordapp
 
 ---
 
-## Dockerfile
+### Dockerfile
 
 ```dockerfile
 FROM python:3.12-slim
