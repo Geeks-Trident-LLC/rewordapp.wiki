@@ -79,7 +79,7 @@ Enables MAC‑address detection and rewriting. When set to `true`, RewordApp ide
 
 ---
 
-## Supported Patterns
+### Supported Patterns
 RewordApp detects MAC addresses only when they appear in the form:
 
 ```
@@ -130,7 +130,7 @@ Enables IPv4‑address detection and rewriting. When set to `true`, RewordApp id
 
 ---
 
-## Supported Patterns
+### Supported Patterns
 
 RewordApp detects IPv4 addresses only when they appear in the form:
 
@@ -163,7 +163,7 @@ a1192.168.1.10
 
 ---
 
-## Rewrite Algorithm
+### Rewrite Algorithm
 
 RewordApp applies the following rules when rewriting IPv4 addresses:
 
@@ -188,7 +188,7 @@ Enables IPv6‑address detection and rewriting. When set to `true`, RewordApp id
 
 ---
 
-## Supported Patterns
+### Supported Patterns
 
 RewordApp detects IPv6 addresses only when they appear in the form:
 
@@ -220,7 +220,7 @@ fe80::4ec0:79ff:fedd:d656/30
 
 ---
 
-## Rewrite Algorithm
+### Rewrite Algorithm
 
 RewordApp applies the following rules when rewriting IPv6 addresses:
 
@@ -235,12 +235,160 @@ RewordApp applies the following rules when rewriting IPv6 addresses:
 
 ## rewrite_number
 
+### Format
+```yaml
+rewrite_number: <boolean>
+```
+
+### Purpose
+Enables numeric detection and rewriting. When set to `true`, RewordApp identifies standalone number tokens in the input and rewrites them according to the active rules.
 
 ---
 
+### Supported Patterns
+
+RewordApp detects numbers only when they appear in the form:
+
+```
+<prefix><number><suffix>
+```
+
+Where:
+
+- `<prefix>` is **not** an alphanumeric character.  
+- `<suffix>` is **not** an alphanumeric character.
+
+These constraints ensure the number is not attached to surrounding text (e.g., `abc123` is not treated as a number token).
+
+**Examples (supported):**
+```
+56
+12.99
+.237
+68.
+(56, 12.99, 0.35, .237, 68., +24, -55.83)
+```
+
+---
+
+### Rewrite Algorithm
+
+RewordApp applies the following rules when rewriting numbers:
+
+- Rewrite every **non‑zero digit**.  
+- Preserve every **zero digit**.  
+
+This ensures rewritten numbers maintain their original shape and zero structure while still producing obfuscated values.
+
+---
 ## rewrite_file_permission
 
+### Format
+```yaml
+rewrite_file_permission: <boolean>
+```
+
+### Purpose
+Enables detection and rewriting of file‑permission tokens. When set to `true`, RewordApp identifies both Unix‑style and Windows‑style permission strings and rewrites them according to the active rules.
+
+---
+
+### Supported Patterns
+
+RewordApp recognizes two major permission formats:
+
+```
+Nix‑like file permission
+========================
+<nix-file-type><owner><group><other><extended-attributes>
+
+Windows file permission
+=======================
+<win-file-type><win-permission-5-characters>
+```
+
+Where:
+
+- `<nix-file-type>` is one of: `d`, `l`, `c`, `b`, `p`, `s`, `w`, `-`.  
+- `<owner>`, `<group>`, `<other>` are combinations of the standard permission triplets (`r`, `w`, `x`, `t`, `s`, `-`).  
+- `<extended-attributes>` is one or two characters from: `+`, `@`, `.`, `-`.  
+- `<win-file-type>` is either `d` or `-`.  
+- `<win-permission-5-characters>` consists of any of: `r`, `h`, `s`, `a`, `i`, `l`, `-`.
+
+**Examples (supported):**
+```
+drwxr-xr-x
+-rw-r--r--
+
+d-----
+d-r---
+dar--l
+-a----
+```
+
+---
+
+### Rewrite Algorithm
+
+RewordApp applies the following rules when rewriting file‑permission strings:
+
+- Preserve `<nix-file-type>`, `<win-file-type>`, and `<extended-attributes>`.  
+- Rewrite `<owner>`, `<group>`, and `<other>` while preserving sticky bits (`t`, `T`) and special bits (`s`, `S`).  
+- Rewrite characters in `<win-permission-5-characters>` only when the character is not `-`.
 
 ---
 
 ## rewrite_word
+
+### Format
+```yaml
+rewrite_word: <boolean>
+```
+
+### Purpose
+Enables detection and rewriting of word tokens. When set to `true`, RewordApp identifies standalone word segments and rewrites them according to the active rules.
+
+---
+
+### Supported Patterns
+
+RewordApp treats a token as a word when it appears in the form:
+
+```
+<prefix><word><suffix>
+```
+
+Where:
+
+- `<prefix>` consists only of punctuation characters.  
+- `<suffix>` consists only of punctuation characters.  
+- `<word>` is a sequence of characters containing **at least one alphanumeric character**.
+
+This prevents accidental rewriting of punctuation-only segments or text fused with surrounding characters.
+
+**Examples (supported):**
+```
+var1=2
+-----a+++++
+Geeks
+Trident
+```
+
+---
+
+### Rewrite Algorithm
+
+RewordApp applies the following rules when rewriting a word:
+
+- Preserve the letters **y** and **Y**.  
+- Replace any of **i, o, u** with a randomly chosen value from `{i, o, u}`, without repetition; apply the same rule for uppercase.  
+- Replace any of **a, e** with a randomly chosen value from `{a, e}`, without repetition; apply the same rule for uppercase.  
+- Replace any of **b, c, d, f** with a randomly chosen value from that same set, without repetition; apply the same rule for uppercase.  
+- Replace all remaining lowercase letters with a randomly chosen lowercase letter from the remaining pool, without repetition; apply the same rule for uppercase.  
+- Replace **0 or 1** with a randomly chosen value from `{0, 1}`, without repetition.  
+- Replace digits **2–9** with a randomly chosen value from `{2–9}`, without repetition.  
+- If the word matches an **octal** pattern, generate a new valid octal value.  
+- If the word matches a **binary** pattern, generate a new valid binary value.  
+- If the word matches a **file path with a known extension**, preserve the extension and rewrite directory and base name.
+
+
