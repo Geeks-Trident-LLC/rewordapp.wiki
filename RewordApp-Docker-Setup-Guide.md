@@ -299,3 +299,38 @@ Mode                 LastWriteTime         Length Name
 
 PS C:\Users\tester\workspace\docker>
 ```
+
+---
+
+## Cleanup (Optional)
+
+
+**Cleaning Up Images**
+If you want to remove the image you built or pulled:
+
+```powershell
+docker rmi rewordapp-cli
+```
+
+Or remove all unused images:
+
+```powershell
+docker image prune -f
+```
+
+---
+
+**Full Cleanup (Containers + Images + Cache)**
+If you want a full reset after experimenting:
+
+```powershell
+docker system prune -a -f
+```
+
+This removes:
+
+- Stopped containers  
+- Unused images  
+- Unused networks  
+- Build cache  
+
