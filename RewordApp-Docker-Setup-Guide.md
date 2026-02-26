@@ -213,7 +213,7 @@ PS C:\Users\tester\workspace\docker>
 
 ### Use `dummy-data.txt`
 
-Below is a sample snippet from a Linux command:
+Below is a sample snippet captured from a Windows PowerShell command:
 
 > `(dir | Out-String).Trim() | Out-File -FilePath dummy-data.txt -Encoding ascii`
 
