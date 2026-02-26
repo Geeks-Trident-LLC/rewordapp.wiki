@@ -86,7 +86,7 @@ RewordApp applies the following rules when rewriting a datetime:
    - Hour randomly chosen from `0–9`, `10–12`, or `13–23`.  
    - Minute randomly chosen from `0–9` or `10–59`.  
    - Second randomly chosen from `0–9` or `10–59`.  
-3. **Ensure the generated datetime is earlier** than the original datetime.  
+3. **Ensure the generated datetime is earlier** than the original datetime.  If original value is `Jan 1, 2026 00:00:00`, the generated datetime must fall in the previous year (2025).
 4. **Reconstruct the rewritten datetime** so that its textual structure matches the original format.  
    - Example:  
      - Original: `"Feb  3 03:21"`  
