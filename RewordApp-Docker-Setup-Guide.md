@@ -150,6 +150,7 @@ drwxr-xr-x  4 root     root      4096 Feb  3 03:21 ..
 Generate an initial rewrite rule file based on the structure of the data:
 
 ```powershell
+# powershell command
 docker run --rm `
   -v "$($PWD.Path):/app" `
   rewordapp-cli `
@@ -236,6 +237,7 @@ Mode                 LastWriteTime         Length Name
 Generate an initial rewrite rule file based on the structure of the data:
 
 ```powershell
+# powershell command
 docker run --rm `
   -v "$($PWD.Path):/app" `
   rewordapp-cli `
