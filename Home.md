@@ -36,9 +36,7 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 - **[Obfuscated Form -> Gen‑AI Solutions](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Obfuscated-Form-%E2%80%90-Gen%E2%80%90AI-Workflow)** - Safely provide AI with context without exposing sensitive data.
 
-- **Obfuscated Form for Tech Support** - Share logs and system messages securely.
-
-- **Obfuscated Form for Field Service** - Protect customer data while enabling troubleshooting.
+- **Obfuscated Form for Tech Support or Field Service** - Protect customer data while enabling troubleshooting, share logs, or system messages securely.
 
 - **Obfuscated Form for External Users** - Collaborate with vendors or contractors without leaking internal details.
 
