@@ -160,10 +160,10 @@ docker run --rm `
 The generated `dummy-rule.txt` will look similar to:
 
 ```yaml
-#########################################################################
+###################################################################
 # See the full list of rewrite rules in the wiki:
-# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rule-Editor
-#########################################################################
+# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rules
+###################################################################
 rewrite_on_each_generate: true
 rewrite_word: true
 rewrite_number: true
@@ -177,10 +177,10 @@ rewrite_file_permission: true
 You can now extend or adjust the rules. For example, enabling datetime rewriting:
 
 ```yaml
-#########################################################################
+###################################################################
 # See the full list of rewrite rules in the wiki:
-# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rule-Editor
-#########################################################################
+# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rules
+###################################################################
 rewrite_on_each_generate: true
 rewrite_word: true
 rewrite_number: true
@@ -247,10 +247,10 @@ docker run --rm `
 The generated `dummy-rule.txt` will look similar to:
 
 ```yaml
-#########################################################################
+###################################################################
 # See the full list of rewrite rules in the wiki:
-# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rule-Editor
-#########################################################################
+# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rules
+###################################################################
 rewrite_on_each_generate: true
 rewrite_word: true
 rewrite_file_permission: true
@@ -264,10 +264,10 @@ rewrite_number: true
 You can now extend or adjust the rules. For example, enabling datetime rewriting:
 
 ```yaml
-#########################################################################
+###################################################################
 # See the full list of rewrite rules in the wiki:
-# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rule-Editor
-#########################################################################
+# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rules
+###################################################################
 rewrite_on_each_generate: true
 rewrite_word: true
 rewrite_number: true
