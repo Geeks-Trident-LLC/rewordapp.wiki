@@ -172,10 +172,10 @@ Rewrite rules are defined in **dictionary‑style YAML** and control how RewordA
 One example: rewriting the output of a Linux `ping -c4 www.xyz.com` command and auto‑generating rewrite rules:
 
 ```yaml
-#########################################################################
+###################################################################
 # See the full list of rewrite rules in the wiki:
-# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rule-Editor
-#########################################################################
+# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rules
+###################################################################
 rewrite_on_each_generate: true
 rewrite_word: true
 rewrite_url: true
@@ -186,10 +186,10 @@ rewrite_number: true
 Another example: rewriting the output of `ls -la` and auto‑generating rules:
 
 ```yaml
-#########################################################################
+###################################################################
 # See the full list of rewrite rules in the wiki:
-# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rule-Editor
-#########################################################################
+# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rules
+###################################################################
 rewrite_on_each_generate: true
 rewrite_word: true
 rewrite_number: true
