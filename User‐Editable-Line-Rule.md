@@ -22,7 +22,7 @@ unchanged_lines: <idx-i>, <idx-j>:<width>, ..., <idx-n>
   - Both indices may be positive or negative.
   - `<idx-j>` must be **less than** `<idx-k>`.
   - `"null"` or `"none"` for `<idx-j>` means the first line.
-  - `"null"`, `"none"`, or `"eof"` for `<idx-k>` means the last line.
+  - `"eof"` for `<idx-k>` means the last line.
 
 - **`<idx-j>:<width>`** defines a starting index and a number of lines to include.
   - `"null"` or `"none"` for `<idx-j>` is interpreted as the first line.
