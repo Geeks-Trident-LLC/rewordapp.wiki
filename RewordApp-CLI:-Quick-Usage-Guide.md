@@ -220,10 +220,10 @@ unchanged_lines: 4
 Example of a modified `dummy-rule.txt`
 
 ```yaml
-#########################################################################
+###################################################################
 # See the full list of rewrite rules in the wiki:
-# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rule-Editor
-#########################################################################
+# https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Rewrite-Rules
+###################################################################
 rewrite_on_each_generate: true
 rewrite_word: true
 rewrite_file_permission: true
