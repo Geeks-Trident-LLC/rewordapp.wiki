@@ -56,7 +56,7 @@ Yes. Both the CLI and GUI support **preview mode**, letting you test rules on sa
 
 ### 🔄 Are rewrites reversible?
 
-🔴 Rewrites are **not** reversible. 
+🔴 Rewrites are **not** reversible. 🔴 
 
 The rewrite process is intentionally one‑way: once a token is transformed, the original value cannot be reconstructed from the output. What *is* preserved is the **structural pattern** of the original token, which means someone could only “reverse” it by **guessing** based on that structure—not by decoding.
 
@@ -107,12 +107,41 @@ Yes. The `RewordBuilder` API lets you integrate rewriting logic directly into Py
 ---
 
 ### 🛡️ Does RewordApp store my data?
-No. RewordApp processes text locally. It does not upload, transmit, or store your content anywhere outside your machine unless you explicitly save output files.
 
----
+🟢 **No — when using only built‑in rules** 🟢
 
-### 🧭 What happens if GitHub Wiki goes down?
-The project includes a **local backup of all Wiki pages** so documentation can be restored even if the GitHub Wiki becomes unavailable.
+RewordApp processes all text locally on your machine. It does not upload, transmit, or store your content anywhere outside your device unless you explicitly save output files. Built‑in rules are fully self‑contained and do not send data to external modules or services.
+
+
+🟠 **Yes — potentially, when using user‑defined rules** 🟠
+
+When you create or load user‑defined rules such as:
+
+```
+<rule-name>:
+  <type>: token | position
+  <detect>: pattern | optional
+  <priority>: k-th
+  <perform>:
+    <module>: module-name
+    <function>: function-name
+    <kwargs>:
+      ...
+```
+
+or overwrite rules like:
+
+```
+overwrite:
+  <builtin-rule>:
+    <perform>:
+      <module>: module-name
+      <function>: function-name
+      <kwargs>:
+        ...
+```
+
+RewordApp will pass data to the user‑provided function. These functions are **not created, owned, or controlled by RewordApp developers**, and their behavior—including whether they store, transmit, or log data—depends entirely on the module’s author. Users must review or contact the creators of those modules to understand how data is handled.
 
 ---
 
