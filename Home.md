@@ -62,3 +62,6 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 - **GCP Deployment** - Cloud Run, App Engine, or Compute Engine options.
 
+---
+
+## ❓ [FAQ](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/FAQ)
