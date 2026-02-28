@@ -22,7 +22,7 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 - **[User-Editable Line Rules](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/User%E2%80%90Editable-Line-Rule)** - Define rewrite behavior based on positional or structural patterns within each line.
 
-- **Future Rewrite Rule Extensions** - Planned enhancements and advanced rule concepts.
+- **[Future Rewrite Rule Extensions](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Future-Rule-Extensions)** - Planned enhancements and advanced rule concepts.
 
 ---
 
