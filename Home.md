@@ -64,4 +64,6 @@ Use this wiki to explore features, rewrite rules, programming concepts, deployme
 
 ---
 
-## ❓ [FAQ](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/FAQ)
+## ❓ FAQ
+
+- [Frequently Asked Questions](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/FAQ)
