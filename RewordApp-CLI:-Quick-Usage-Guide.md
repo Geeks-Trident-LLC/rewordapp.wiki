@@ -62,18 +62,14 @@ rewordapp 0.3.2
 ```
 ```
 (test_venv) PS C:\Users\tester\workspace> rewordapp --dependency
-+---------------------------------------------------+
-| RewordApp v0.3.2 CE                               |
-| Platform: Windows 11 - Python 3.14.3              |
-| --------------------                              |
-| Dependencies:                                     |
-|   + Package: genericlib v0.6.3                    |
-|              https://pypi.org/project/genericlib/ |
-|   + Package: regexapp v0.6.2                      |
-|              https://pypi.org/project/regexapp    |
-|   + Package: pyyaml v6.0.3                        |
-|              https://pypi.org/project/PyYAML/     |
-+---------------------------------------------------+
++-----------------------------------------------+
+| RewordApp v0.3.2 CE                           |
+| Platform: Windows 11 - Python 3.14.3          |
+| --------------------                          |
+| Dependencies:                                 |
+|   + Package: pyyaml v6.0.3                    |
+|              https://pypi.org/project/PyYAML/ |
++-----------------------------------------------+
 ```
 
 ---
