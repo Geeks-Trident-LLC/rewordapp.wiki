@@ -18,8 +18,6 @@ docker-rewordapp/
 
 ```txt
 pyyaml
-genericlib
-regexapp
 rewordapp
 ```
 
@@ -199,7 +197,6 @@ PS C:\Users\tester\workspace\docker> docker run --rm `
   -v "$($PWD.Path):/app" `
   rewordapp-cli `
   rewordapp --data-file dummy-data.txt --rule-file dummy-rule.txt
-2026-02-26 00:09:43.203439 - /root/.regexapp/user_references.yaml file is created.
 jijet 477
 d--xrw-r-x 47 qcikogaw qcikogaw  3069 Jan 31 16:03 .
 d--xrw-rw-  3 wiij     wiij      3069 Jan  9 05:18 ..
@@ -287,7 +284,6 @@ PS C:\Users\tester\workspace\docker> docker run --rm `
 >>   -v "$($PWD.Path):/app" `
 >>   rewordapp-cli `
 >>   rewordapp --data-file dummy-data.txt --rule-file dummy-rule.txt
-2026-02-26 00:23:20.668270 - /root/.regexapp/user_references.yaml file is created.
 Cozabwuzy: D:\Ilazl\wkciu\huzglneba\cubgaz
 
 
