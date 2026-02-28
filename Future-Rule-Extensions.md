@@ -1,5 +1,3 @@
-# Future Rule Extensions in RewordApp
-
 RewordApp began as a practical tool for rewriting text using a curated set of built‑in rules. As the project grows, users increasingly expect deeper control, custom logic, and the ability to shape the rewrite process to fit their own workflows. The next major evolution of RewordApp focuses on **Future Rule Extensions**—a shift from a fixed rule set to a flexible, extensible, rule‑driven architecture.
 
 ---
