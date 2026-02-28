@@ -6,6 +6,6 @@ This section outlines how RewordApp detects, rewrites, and structures sensitive 
 
 - **[User-Editable Line Rules](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/User%E2%80%90Editable-Line-Rule)** - Define rewrite behavior based on positional or structural patterns within each line.
 
-- **Future Rewrite Rule Extensions** - Planned enhancements and advanced rule concepts that will expand the rewrite engine’s flexibility.
+- **[Future Rewrite Rule Extensions](https://github.com/Geeks-Trident-LLC/rewordapp/wiki/Future-Rule-Extensions)** - Planned enhancements and advanced rule concepts that will expand the rewrite engine’s flexibility.
 
 - **Demo** - Examples showing how rewrite rules transform real input into safe, obfuscated output.
