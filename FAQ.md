@@ -38,7 +38,46 @@ Run `rewordapp` with input text or files. You can load rule files, rewrite text,
 ---
 
 ### 🧪 Can I test rewrite rules before using them?
-Yes. Both the CLI and GUI support **preview mode**, letting you test rules on sample text before applying them to real data.
+
+Yes. RewordApp never stores your raw input data in either CLI or GUI mode. You choose whether to save the generated obfuscated output or the generated rule file.
+
+➖➖➖➖➖➖
+
+**CLI Mode**
+
+RewordApp only writes data to disk when you explicitly use `--output-file` or `--save-rule-file`. When this happens, the CLI prints confirmation messages such as:
+
+- `+++ Rewrite rule has been saved to '...'`
+- `+++ Rewritten content has been saved to '...'`
+
+**Example**
+
+```powershell
+(venv) PS C:\Users\tester\workspace\test_data> rewordapp --data "192.168.0.1" --output-file dummy-output.txt --save-rule-file dummy-rule.txt
++++ Rewrite rule has been saved to 'dummy-rule.txt'.
++++ Rewritten content has been saved to 'dummy-output.txt'.
+(venv) PS C:\Users\tester\workspace\test_data>
+```
+
+If you saved these files accidentally, remove them manually:
+
+```powershell
+# PowerShell
+del dummy-output.txt
+del dummy-rule.txt
+
+# Bash
+rm dummy-output.txt
+rm dummy-rule.txt
+```
+
+➖➖➖➖➖➖
+
+**GUI Mode**
+
+If you click the **Save** button, the GUI opens a *Save As* dialog that lets you store the generated obfuscated output. Once you confirm the save, the file is written to disk and must be removed manually if it wasn’t intended.
+
+The GUI currently does not support loading a rule file directly. To use an existing rule file, copy its contents to the clipboard and paste them into the Rule Editor.
 
 ---
 
@@ -116,6 +155,33 @@ Yes. RewordApp is designed to safely prepare text for AI systems by removing sen
 
 ### 🧩 Can I embed RewordApp in my own application?
 Yes. The `RewordBuilder` API lets you integrate rewriting logic directly into Python applications or automation workflows.
+
+RewordBuilder accepts four parameters:
+
+```
+>>> from rewordapp import RewordBuilder
+>>> 
+>>> help(RewordBuilder)
+Help on class RewordBuilder in module rewordapp.core:                                                                           
+
+class RewordBuilder(builtins.object)
+ |  RewordBuilder(
+ |      text: str = '',
+ |      data_file: str = '',
+ |      rule_text: str = '',
+ |      rule_file: str = ''
+ |  ) -> None
+...
+```
+
+**Example**
+```
+>>> from rewordapp import RewordBuilder
+>>> builder = RewordBuilder(text="192.168.1.10")
+>>> builder.rewritten
+'192.119.9.89'
+>>> 
+```
 
 ---
 
