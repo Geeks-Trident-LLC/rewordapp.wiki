@@ -22,24 +22,46 @@ RewordApp can operate entirely with built‑in rules, or you can extend and over
 ---
 
 ### 🖥️ Does RewordApp have a GUI?
-Yes. The GUI provides:
-- Live previews  
-- Rule inspection  
-- Interactive rewriting  
-- Easy file loading and saving  
 
-Launch it with `rewordapp --gui` or `reword-app`.
+Yes — you can launch the graphical interface with:
+
+```bash
+rewordapp --gui
+```
+
+or 
+
+```bash
+reword-app
+```
 
 ---
 
 ### 💻 How do I use the CLI?
-Run `rewordapp` with input text or files. You can load rule files, rewrite text, and export output. The CLI is ideal for automation, CI/CD, and scripting.
+
+Run `rewordapp` with inline input text:
+
+```bash
+rewordapp --data "192.168.0.1"
+```
+
+Run `rewordapp` with an input file:
+
+```bash
+rewordapp --data-file dummy-data.txt
+```
+
+Run `rewordapp` with an input file and a rule file:
+
+```bash
+rewordapp --data-file dummy-data.txt --rule-file dummy-rule.txt
+```
 
 ---
 
 ### 🧪 Can I test rewrite rules before using them?
 
-Yes. RewordApp never stores your raw input data in either CLI or GUI mode. You choose whether to save the generated obfuscated output or the generated rule file.
+Yes. RewordApp never stores your raw input data in either CLI or GUI mode. You choose whether to save the generated obfuscated output or the generated rule file, so testing rewrite rules is safe and does not persist any data unless you explicitly save it.
 
 ➖➖➖➖➖➖
 
